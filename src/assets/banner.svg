@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-label="CBS Token Checker">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="55%" stop-color="#d86f00"/>
+      <stop offset="100%" stop-color="#b85a00"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="180" rx="20" fill="url(#bg)"/>
+  <rect width="720" height="90" rx="20" fill="url(#shine)"/>
+  <circle cx="620" cy="42" r="72" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="88" cy="148" r="56" fill="#ffffff" fill-opacity="0.06"/>
+  <text x="360" y="82" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.02em">CBS Token Checker</text>
+  <text x="360" y="118" text-anchor="middle" fill="#fff4e8" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Solana token research tool</text>
+</svg>
